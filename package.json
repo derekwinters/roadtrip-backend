@@ -24,19 +24,19 @@
   },
   "dependencies": {
     "chess.js": "^1.4.0",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "pg": "^8.23.1",
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/pg": "^8.23.1",
     "all-the-cities": "^3.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "topojson-client": "^3.1.0",
     "tsx": "^4.23.15",
     "typescript": "^5.8.0",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "us-atlas": "^3.0.1",
     "vitest": "^5.1.2",
     "word-list": "^4.1.0",
